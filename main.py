@@ -14,7 +14,7 @@ LINE = (
 
 def main() -> None:
     line = " ".join(LINE.split())
-    assert "\n" not in line
+    assert "\n" not in line, "entry must be a single line"
     assert 1 <= len(line) <= 199, len(line)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
